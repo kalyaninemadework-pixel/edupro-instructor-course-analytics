@@ -1,5 +1,8 @@
 # Instructor Performance and Course Quality Evaluation on EduPro
 
+> **[Live Interactive Dashboard](https://edupro-instructor-course-analytics-pcsaojyieagrzqedwnezmh.streamlit.app)** | **[Project Walkthrough Video](https://youtube.com/shorts/RcbQoK4vmmY?si=SzejEAn48RGxZuQy)** | **[Research Paper](reports/Research_Paper.md)**
+
+
 End-to-end relational analytics pipeline, research paper, and interactive **Streamlit** dashboard integrating **Teachers (60)**, **Courses (60)**, and **Transactions (10,000)** on EduPro (`$911,323.47` total revenue).
 
 ## Key Analytical Findings
